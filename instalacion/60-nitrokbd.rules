@@ -1,0 +1,4 @@
+# Da acceso al chip de iluminación del teclado (ENE KB5130, 0CF2:5130, por I2C)
+# solo al usuario con la sesión activa. El número 60 es obligado: systemd
+# procesa «uaccess» en 73-seat-late.rules.
+SUBSYSTEM=="hidraw", KERNELS=="0018:0CF2:5130.*", TAG+="uaccess"

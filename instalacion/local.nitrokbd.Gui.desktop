@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Luz del teclado
+Comment=Colores, efectos y brillo del teclado del Acer Nitro
+Exec=nitrokbd-gui
+Icon=local.nitrokbd.Gui
+Categories=Settings;HardwareSettings;
+Keywords=teclado;luz;color;rgb;nitro;nitrosense;keyboard;backlight;
+StartupNotify=true

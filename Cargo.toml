@@ -1,0 +1,31 @@
+[workspace]
+members = ["gui"]
+# La interfaz necesita las bibliotecas de GNOME; la línea de órdenes, no.
+default-members = ["."]
+
+[workspace.lints.rust]
+# La única excepción está en src/ioctl.rs, con su justificación.
+unsafe_code = "deny"
+
+[package]
+name = "nitrokbd"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Iluminación del teclado del Acer Nitro V 16S AI (ANV16S-41) en Linux"
+license = "MIT"
+publish = false
+
+[dependencies]
+lexopt = "0.3"
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+toml = "0.9"
+
+[lints]
+workspace = true
+
+[profile.release]
+lto = true
+codegen-units = 1
+overflow-checks = true

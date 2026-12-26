@@ -1,0 +1,16 @@
+[package]
+name = "nitrokbd-gui"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+description = "Interfaz gráfica de nitrokbd para GNOME"
+license = "MIT"
+publish = false
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.9", features = ["v1_5"] }
+gtk = { package = "gtk4", version = "0.11", features = ["v4_10"] }
+nitrokbd = { path = ".." }
+
+[lints]
+workspace = true
